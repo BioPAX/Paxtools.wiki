@@ -26,37 +26,24 @@ p.add(ConBox.peToER(), "P2", "PR2");
 p.add(ConBox.equal(false), "PR2", "PR1");
 ```
 
-To learn how to use, please start with the [Quick Start Guide](https://github.com/BioPAX/pattern/wiki/QuickStartGuide).
-
-A [Javadoc](http://biopax.github.io/pattern/index.html) is also available.
+To learn how to use, please start with the [[PatternQuickStart]].
 
 ### Searching for binary interactions ###
 
-As an example use of this pattern search framework, we defined a set of patterns that capture useful binary interactions between proteins and small molecules in a BioPAX model. Binary interaction types include upstream-to-downstream signal transmissions, controlling expression changes, sequential catalysis by metabolic enzymes, controlling transportation, enzymes consuming or producing chemicals, etc. [Read more](https://github.com/BioPAX/pattern/wiki/UsingBinaryInteractionFramework).
+As an example use of this pattern search framework, we defined a set of patterns that capture useful binary interactions between proteins and small molecules in a BioPAX model. Binary interaction types include upstream-to-downstream signal transmissions, controlling expression changes, sequential catalysis by metabolic enzymes, controlling transportation, enzymes consuming or producing chemicals, etc.; read more about [[PatternBinaryInteractionFramework]].
 
 ### Using the software ###
 
-You can find a "fat" (with dependencies) biopax-pattern jar file in [BioPAX Downloads](http://www.biopax.org/downloads/paxtools/).
+You can find the "fat" (paxtools with dependencies) jar file in [BioPAX Downloads](http://www.biopax.org/downloads/paxtools/) or the Maven repository (in the paxtools-console module).
 
 [Maven](http://maven.apache.org) users can add the following lines to their project pom files to use biopax-pattern framework.
 
 ```
 <repositories>
 	<repository>
-		<id>biopax.release.repo</id>
-		<name>BioPAX releases</name>
-		<url>http://www.biopax.org/m2repo/releases</url>
-		<snapshots>
-			<enabled>false</enabled>
-		</snapshots>
-	</repository>
-	<repository>
-		<id>biopax.snapshot.repo</id>
-		<name>BioPAX snapshots</name>
-		<url>http://www.biopax.org/m2repo/snapshots</url>
-		<releases>
-			<enabled>false</enabled>
-		</releases>
+		<id>ossrh</id>
+		<name>OSSRH Repository</name>
+		<url>https://oss.sonatype.org/content/groups/public/</url>
 	</repository>
 </repositories>
 
@@ -71,16 +58,16 @@ You can find a "fat" (with dependencies) biopax-pattern jar file in [BioPAX Down
 
 ### Searching for pre-defined patterns ###
 
-This software is developed as a library, however it also supports searching BioPAX models using some pre-defined patterns and output formats, without any programming. To do this, run the biopax-pattern jar with the following command.
+This software is developed as a library, however it also supports searching BioPAX models using some pre-defined patterns and output formats, without any programming. To do this, run the Paxtools JAR (since version 4.3.1-SNAPSHOT) with the following command.
 
 ```
-java -Xmx5G -jar biopax-pattern-{version}.jar
+java -Xmx5G -jar paxtools-{version}.jar pattern
 ```
 
 A dialog will appear and let you to select a model, a pattern, and output file name.
 
 ### How to cite ###
-If biopax-pattern framework was useful for your research, please cite the below article in your publications.
+If the BioPAX pattern framework was useful for your research, please cite the below article in your publications.
 
 Ö Babur, BA Aksoy, I Rodchenkov, SO Sümer, C Sander, E Demir [Pattern search in BioPAX models](http://bioinformatics.oxfordjournals.org/content/30/1/139.full.html) Bioinformatics (2014) 30 (1): 139-140.
 doi: 10.1093/bioinformatics/btt539
