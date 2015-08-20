@@ -31,7 +31,7 @@ Match m = ... // next Match
 PhysicalEntity pe = (PhysicalEntity) m.get("left PE", p);
 ```
 
-If you are unfamiliar with Paxtools environment and want to do as minimum programming as possible, then please check [this page](SearchingPatternsInAModel#Through_the_Miner_interface.md) for simplest use cases. In both cases, users have to learn how to construct a pattern, and it is described in the rest of this document.
+If you are unfamiliar with Paxtools environment and want to do as minimum programming as possible, then please check [[PatternSearchingModel]] for simplest use cases. In both cases, users have to learn how to construct a pattern, and it is described in the rest of this document.
 
 # Elements of the Framework #
 
@@ -64,7 +64,7 @@ public static Constraint erToPE()
 
 # Types of Constraints #
 
-The complete list of constraints is documented in [Javadoc](http://javadoc.biopax-pattern.googlecode.com/hg/index.html). Below text aims to serve as a mini tutorial.
+The complete list of constraints is documented in the Javadoc. Below text aims to serve as a mini tutorial.
 
 ## Basic Traversal ##
 
@@ -143,7 +143,7 @@ new NOT(new PathConstraint("Control/controlled*:Conversion"));
 
 ## Traversing Conversions ##
 
-When we reach a `Conversion` from a participant `PhysicalEntity` while constructing a pattern, we can continue towards the other side, or towards the same side of the conversion using the `ConversionSide` constraint. We can re-write the example in the [A Quick Example](QuickStartGuide#A_Quick_Example.md) section, this time starting from a `PhysicalEntity` instead of the `Conversion`.
+When we reach a `Conversion` from a participant `PhysicalEntity` while constructing a pattern, we can continue towards the other side, or towards the same side of the conversion using the `ConversionSide` constraint. We can re-write the example in the [[PatternQuickStart]] (A Quick Example section), this time starting from a `PhysicalEntity` instead of the `Conversion`.
 
 ```
 Pattern p = new Pattern(PhysicalEntity.class, "PE"); // PhysicalEntity is the initial element in a pattern match
