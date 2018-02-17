@@ -71,8 +71,6 @@ d.setVisible(true);
 ```
 This code is also available in test sources as a class named org.biopax.paxtools.pattern.miner.MinerTest.
 
-The GUI will appear as below, where the user can select the model file, and output filename. This dialog can also automatically download and use Pathway Commons data. If the source model is too big then consider running the code using the virtual machine parameter -Xmx and increase the maximum heap size as necessary. Loading the complete Pathway Commons data will require more than 4GB memory.
-
-![http://image.biopax-pattern.googlecode.com/hg/MinerDialog.png](http://image.biopax-pattern.googlecode.com/hg/MinerDialog.png)
+The GUI will appear, where the user can select a model file, and output filename. This dialog can also automatically download and use Pathway Commons data. If the source model is too big then consider running the code using the virtual machine parameter -Xmx and increase the maximum heap size as necessary. Loading the complete Pathway Commons data will require more than 4GB memory.
 
 Feel free to modify this code with your own pattern and your way of handling the result.
