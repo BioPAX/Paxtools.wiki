@@ -76,7 +76,7 @@ new PathConstraint("Control/controlled*:TemplateReaction");
 
 This example starts from a `Control`, and traverses controlled objects recursively while they are other controls, and output if it reaches a `TemplateReaction`. `PathConstraint` makes use of the full power of `PathAccessor`. It is user's responsibility to make sure that the output of the `PathAccessor` is a `BioPAXElement`. Otherwise an error will occur in the runtime.
 
-`MultiPathConstraint` provides a way to aggregate multiple `PathAccessors`. Following example is for reaching all generic equivalents of a `PhysicalEntity`.
+`MultiPathConstraint` provides a way to aggregate multiple `PathAccessors`. Following example is for reaching all generic equivalents of a `PhysicalEntity`, traversing through the possible multi-level nesting. The first path string traverses toward more specific elements, and the second path string traverses toward more general elements in recursive fashion.
 
 ```
 new MultiPathConstraint("PhysicalEntity/memberPhysicalEntity*", "PhysicalEntity/memberPhysicalEntityOf*");
