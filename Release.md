@@ -74,6 +74,7 @@ Once the release, site, distribution are done, it it time to merge the changes b
     git merge release-X.Y.Z
     git branch -d release-X.Y.Z
     git push --tags
+    git push
 ```
 
 ## Releasing to the Maven Central repository
